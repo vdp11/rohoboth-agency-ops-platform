@@ -1,0 +1,14 @@
+{
+  "status": "commited",
+  "serverPort": 34871,
+  "localEndpoint": "http://localhost:3000",
+  "executionArgs": {
+    "projectName": "rohoboth-agency-ops-platform",
+    "projectPath": "/home/dkvdp/Documents/react-projects/rohoboth-agency-ops-platform",
+    "testIds": [],
+    "additionalInstruction": "Test the project using the context in testsprite_summary.md. The server is already running on http://localhost:3000. Follow the testing strategy: End-to-End login flow, API testing for CRUD, and Edge cases. Use the PRD in prd.md.",
+    "envs": {
+      "API_KEY": "sk-user-p3r1--nbri0DRt57bwz0mn1IZ9OSWAsPkhNZd3DEucgLXhvcDQ0vWLJNK9SsskhFE9EZ_tLINE0ZFFZh2R6daKG2hgZgYfoeadbylnFAL_vuQmwRKrWOgC0QmLh8pn6_WYw"
+    }
+  }
+}

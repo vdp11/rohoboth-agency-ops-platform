@@ -1,0 +1,5 @@
+{
+  "name": "Recruitment Agency Ops Platform",
+  "description": "A comprehensive recruitment agency operations platform featuring role-based access for Admins, Clients, and Staff. Includes compliance tracking, rota scheduling, timesheets, and mobile-optimized portals.",
+  "requestFramePermissions": []
+}
